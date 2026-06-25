@@ -1,0 +1,1 @@
+# C-digoPlanilha-Nomeador
